@@ -1,4 +1,4 @@
-package condition;
+package ternaryoperator;
 
 public class ElectricityBill {
 
